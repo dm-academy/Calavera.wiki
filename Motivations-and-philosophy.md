@@ -1,0 +1,9 @@
+There are multiple motivations for the Calavera and broader InsanIT projects. 
+
+First, IT education needs to keep pace with DevOps, Agile, and Cloud trends. Given the easy availability of computing power and the great flexibility of technologies such as Vagrant, it is easy to create virtual appliances demonstrating key concepts of the new style of IT. 
+
+Second, teaching higher level concepts such as IT service management and enterprise architecture to students without industrial experience is very difficult. Presentations and books are too abstract; a simulation is critical. This is the ultimate goal of the InsanIT project, to create a full simulation of a large scale enterprise with multiple DevOps pipelines interacting against shared services, with requirements for high level portfolio views. 
+
+Finally, architectural work (such as [IT4IT](http://opengroup.org/IT4IT)) too easily becomes abstract and "religious" when not grounded in a concrete reality. Calavera was inspired in part by the IT4IT efforts to define a DevOps toolchain; it was recognized that a reference implementation would be helpful in ensuring the architecture was well grounded. 
+
+Beyond that, IT management has struggled for many years with fruitless, subjective debates around the best way to organize and manage the IT capability. While these simulations can and will not overcome all such obstacles, they are intended to provide helpful empirical insights that may eliminate at least some of the less profitable avenues of debate and argument. 

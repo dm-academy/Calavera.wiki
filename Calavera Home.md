@@ -1,0 +1,13 @@
+Welcome to Calavera!
+
+Calavera is Spanish for "skull." The name was chosen to reflect a walking skeleton, which is an important concept in Agile development. 
+
+Calavera's goal is to provide an end to end simulation of a DevOps toolchain for instructional and research purposes. It has several subprojects: 
+
+Manos ("Hands") - the first subproject, a virtual appliance for test driven development using git, Java, Ant, JUnit, and Tomcat. 
+
+Espina ("Spine") - a subproject to integrate a DevOps build and deploy toolchain including git, Jenkins, and a package repository, integrated with Manos. 
+
+Piernas ("Legs") - a subproject to integrate an engineering toolkit
+
+Calavera is itself a key part of the larger InsanIT project, which will scale up the experiment to multiple Calvera-based toolchains and integrate IT management infrastructure over it, including architecture, portfolio, and service management. 

@@ -10,4 +10,6 @@ Piernas ("legs") for the infrastructure engineering
 
 Thinking about Nervios ("nerves") for the monitoring & service management piece, but that's a ways out yet and I need to figure out the exact scope between Calavera and InsanIT. 
 
+To keep things on the light side, Calavera also translates as a rascal or reveller, which also works :-) 
+
 -Charlie Betz

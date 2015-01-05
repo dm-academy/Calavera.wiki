@@ -6,4 +6,4 @@ Second, teaching higher level concepts such as IT service management and enterpr
 
 Finally, architectural work (such as [IT4IT](http://opengroup.org/IT4IT)) too easily becomes abstract and "religious" when not grounded in a concrete reality. Calavera was inspired in part by the IT4IT efforts to define a DevOps toolchain; it was recognized that a reference implementation would be helpful in ensuring the architecture was well grounded. 
 
-Beyond that, IT management has struggled for many years with fruitless, subjective debates around the best way to organize and manage the IT capability. While these simulations can and will not overcome all such obstacles, they are intended to provide helpful empirical insights that may eliminate at least some of the less profitable avenues of debate and argument. 
+Beyond that, IT management has struggled for many years with fruitless, subjective debates around the best way to organize and manage the IT capability. While these simulations cannot overcome all such obstacles, they are intended to provide helpful insights that may eliminate some of the less profitable arguments. 

@@ -38,3 +38,5 @@ As always, choices had to be made and reasonable people can certainly question t
 * Reasonable transparency as to "what is going on" with the system - stay close to the command line.
 
 This led to the need for essentially a virtual appliance on which the core development and build activity could be based. I considered using Eclipse (and in fact had a completely working Eclipse/Junit/Ant configuration) but when I turned to servlet development the assumption seemed to be that Eclipse needed to live on the same box as Tomcat. (Yes, I am sure there are workarounds, but I wanted to keep things very straightforward.)
+
+The package name is biz.calavera as that domain was available (now owned by Charles Betz). 

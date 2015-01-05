@@ -12,7 +12,7 @@ Piernas ("Legs") - a subproject to integrate an engineering toolkit
 
 Calavera is itself a key part of the larger InsanIT project, which will 
 
--- scale up the experiment to multiple Calvera-based toolchains (or abstract representations of them) 
+-- scale up the experiment to multiple Calavera-based toolchains (or abstract representations of them) 
 
 and 
 

@@ -21,3 +21,5 @@ and
 Here is a diagram (right-click and open in new tab if it's too small. Still figuring out Github wiki capabilities.):
 
 ![](https://github.com/CharlesTBetz/Calavera/blob/master/main/img/CalaveraArchitecture.jpg)
+
+(Skull image from https://openclipart.org, #18054)

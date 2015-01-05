@@ -16,7 +16,7 @@ Calavera is itself a key part of the larger InsanIT project, which will
 
 and 
 
--- integrate IT management infrastructure over them, including architecture, portfolio, and service management, expressed as a reference architecture for the IT4IT standard. 
+-- integrate IT management infrastructure over them, including architecture, portfolio, and service management, expressed as an open source reference implementation of the IT4IT standard. (Yes, this is insane. Hence the name.)
 
 Here is a diagram (right-click and open in new tab if it's too small. Still figuring out Github wiki capabilities.):
 

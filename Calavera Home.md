@@ -14,4 +14,4 @@ Calavera is itself a key part of the larger InsanIT project, which will scale up
 
 Here is a diagram:
 
-
+![](https://github.com/CharlesTBetz/Calavera/blob/master/main/img/CalaveraArchitecture.jpg)

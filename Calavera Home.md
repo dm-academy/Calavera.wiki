@@ -22,4 +22,6 @@ Here is a diagram (right-click and open in new tab if it's too small. Still figu
 
 ![](https://github.com/CharlesTBetz/Calavera/blob/master/main/img/CalaveraArchitecture.jpg)
 
+[Manos release notes](https://github.com/CharlesTBetz/Calavera/wiki/Manos-release-notes)
+
 (Skull image from https://openclipart.org, #18054)

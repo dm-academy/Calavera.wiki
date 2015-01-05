@@ -11,3 +11,7 @@ Espina ("Spine") - a subproject to integrate a DevOps build and deploy toolchain
 Piernas ("Legs") - a subproject to integrate an engineering toolkit
 
 Calavera is itself a key part of the larger InsanIT project, which will scale up the experiment to multiple Calvera-based toolchains (or abstractions) and integrate IT management infrastructure over them, including architecture, portfolio, and service management, expressed as a reference architecture for the IT4IT standard. 
+
+Here is a diagram:
+
+

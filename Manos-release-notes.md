@@ -30,6 +30,7 @@ More discussion....
 As always, choices had to be made and reasonable people can certainly question them. Let's start with requirements: 
 
 * End to end development pipeline involving an actual compile step
+* No recurring Cloud charges or credit card #s required from students (or faculty!) Assumption (for next couple years) is at least one reasonably sized physical server in a lab. This will likely change... 
 * End state application accessible via a browser
 * Test driven development and continuous integration
 * Support for Mac, Windows, and Linux

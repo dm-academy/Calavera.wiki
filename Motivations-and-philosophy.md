@@ -6,6 +6,8 @@ Second, teaching higher level concepts such as IT service management and enterpr
 
 Finally, architectural work (such as [IT4IT](http://opengroup.org/IT4IT)) too easily becomes abstract and "religious" when not grounded in a concrete reality. Calavera was inspired in part by the IT4IT efforts to define a DevOps toolchain; a reference implementation is helpful in ensuring the architecture is well grounded. 
 
+In doing the IT4IT work, I am continually reminded of how IEEE and W3C do standards, with "rough consensus and running code." More abstract standards like IT4IT are challenging, because we get into so many subjective debates. It is my hope that an open simulation test bed might help ground such standards efforts.
+
 Beyond that, IT management has struggled for many years with fruitless, subjective debates around the best way to organize and manage the IT capability. While these simulations cannot overcome all such obstacles, they are intended to provide helpful insights that may eliminate some of the less profitable arguments. 
 
 See also [A DevOps Simulation for Education](http://www.lean4it.com/2014/10/devops-simulation-for-education.html).

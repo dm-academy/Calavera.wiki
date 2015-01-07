@@ -5,7 +5,7 @@ Manos is a Vagrant configuration and a simple associated Java servlet applicatio
 * JUnit
 * Tomcat
 
-The Java project is laid out using the Maven directory approach, although Ant is the only build tool. It consists of two classes, one of which has a Test class. The Ant build compiles, tests, and deploys the Java to the local Tomcat instance, which can then be accessed from an external browser on the workstation. This functionality is the first major module (more on the architecture to come). I am tentatively naming this sub-module, "Manos". (More on the naming to come.)
+The Java project is laid out using the Maven directory approach, although Ant is currently the only build tool. It consists of two classes, one of which has a Test class. The Ant build compiles, tests, and deploys the Java to the local Tomcat instance, which can then be accessed from an external browser on the workstation. This functionality is the first major module (more on the architecture to come). I am tentatively naming this sub-module, "Manos". (More on the naming to come.)
 
 Accessing the Manos project is supposed to be dead simple. 
 

@@ -12,6 +12,6 @@ First, this toolchain does need to be scalable. In general, it seems that the se
 
 We also need Git and a package repository. Those plus all the build tools (e.g. Ant and eventually Maven, etc) and also the capacity required for complex builds leads me to start immediately with a Jenkins master-slave architecture:
 
-![](https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/Jenkins%20integrated.jpg)
+![](https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/Jenkins%20master-slave.jpg)
 
 Thoughts?

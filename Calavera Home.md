@@ -20,7 +20,7 @@ and
 
 Here is a diagram (right-click and open in new tab if it's too small.):
 
-![](https://https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/CalaveraArchitecture.jpg)
+![](https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/CalaveraArchitecture.jpg)
 
 * [Manos release notes](https://github.com/CharlesTBetz/Calavera/wiki/Manos-release-notes)
 * [Motivations and philosophy](https://github.com/CharlesTBetz/Calavera/wiki/Motivations-and-philosophy)

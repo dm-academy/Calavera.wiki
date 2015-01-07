@@ -2,7 +2,7 @@ Welcome to Calavera!
 
 Calavera is Spanish for "skull." The name was chosen to reflect a [walking skeleton](http://alistair.cockburn.us/Walking+skeleton), which is an important concept in Agile development. 
 
-Calavera's goal is to provide an end to end implementation of a DevOps toolchain, using open source projects, for instructional and research purposes. It has several subprojects: 
+Calavera's goal is to provide an integrated, easy to install DevOps toolchain, using open source projects, for instructional and research purposes. It has several subprojects: 
 
 Manos ("Hands") - the first subproject, a Vagrant-based virtual appliance for test driven development using git, Java, Ant, JUnit, and Tomcat. A first alpha version is now [available](https://github.com/CharlesTBetz/Calavera/wiki/Manos-release-notes).
 

@@ -1,1 +1,1 @@
-![](https://github.com/CharlesTBetz/Calavera/blob/master/main/img/skull.jpg)
+![](https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/skull.jpg)

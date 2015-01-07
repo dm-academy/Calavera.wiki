@@ -20,7 +20,7 @@ You can edit the Java and easily re-build and re-deploy it:
 
 1. Go to the /vagrant/manos/src/main/java/biz/calavera/MainServlet.java file 
 1. Find the comment starting with "Edit this message" and edit the string enclosed in quotes below
-1. Open a command prompt in the Manos subdirectory and type "ant" 
+1. Open a command prompt in the Manos subdirectory and type "ant." This will rebuild the Java project and restart the Tomcat server. (Don't do this twice in quick succession at this time.)
 1. Optionally, you can edit Class1.java and edit or create a corresponding test in TestClass1.java. If you then run the Ant build, deployment will fail if the tests do. 
 
 This is all relatively simple, although  it represents a few weeks' work on my part reviewing what little I knew of Java, and climbing a number of new learning curves. But it's nice to have all the environment variable and classpath issues sorted out and have a functioning appliance for test driven development. 

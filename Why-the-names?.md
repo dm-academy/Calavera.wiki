@@ -4,9 +4,14 @@ Beyond the idea of skeletons, I have been thinking much of my ancestors. I have 
 
 Taking the "Calavera" name for the main project, using Spanish names for other parts of the anatomy seemed apropos:
 
-Manos ("hands") for the developer node
-Espina ("spine") for the core pipeline
-Piernas ("legs") for the infrastructure engineering
+*  Manos ("hands") for the developer node
+*  Espina ("spine") for the control pipeline
+*  Brazos ("arms") for the first build slave (Junit/Ant)
+*  Cara ("face") for the production environment
+*  Piernas ("legs") for the infrastructure engineering
+*  Hijo ("boy") for the first project
+
+Note, I am assuming that projects are orthogonal to the pipeline. Other projects (Hija "girl," Gatito "kitten") can exist on the same infrastructure, simulating a shared services environment. This is where it will eventually get complicated... 
 
 Thinking about Nervios ("nerves") for the monitoring & service management piece, but that's a ways out yet and I need to figure out the exact scope between Calavera and InsanIT. 
 

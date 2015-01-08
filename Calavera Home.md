@@ -8,6 +8,10 @@ Manos ("Hands") - the first subproject, a Vagrant-based virtual appliance for te
 
 Espina ("Spine") - a subproject to integrate a DevOps build and deploy toolchain including git, Jenkins, and a package repository, integrated with Manos. 
 
+Brazos ("Arms") - a simulated build environment (consistent with Manos and Cara). 
+
+Cara ("Face") - a simulated production environment (Java/Tomcat). 
+
 Piernas ("Legs") - a subproject to integrate an engineering toolkit
 
 Calavera is itself a key part of the larger InsanIT project, which will 

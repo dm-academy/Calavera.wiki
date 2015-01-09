@@ -1,10 +1,12 @@
 The following individuals and resources have significantly inspired/guided this work:
 
-Gene Kim
-Jez Humble
-Jeff Sussna
-David Micko
-David Raymond
+* Gene Kim
+* Jez Humble
+* Jeff Sussna
+* David Micko
+* David Raymond
+* Aric Aune
+* Mike Nadel
 
 Some important links informing the architecture along the way:
 

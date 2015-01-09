@@ -1,0 +1,12 @@
+The following individuals and resources have significantly inspired/guided this work:
+
+Gene Kim
+Jez Humble
+Jeff Sussna
+David Micko
+David Raymond
+
+Some important links informing the architecture along the way:
+
+http://www.slideshare.net/dstine4/jenkins-and-chef-infrastructure-ci-and-automated-deployment
+

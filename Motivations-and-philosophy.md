@@ -8,7 +8,7 @@ This is the ultimate goal of the InsanIT project, to create a full simulation of
 
 Finally, architectural work (such as [IT4IT](http://opengroup.org/IT4IT)) too easily becomes abstract and "religious" when not grounded in a concrete reality. Calavera was inspired in part by the IT4IT efforts to define a DevOps toolchain; a reference implementation is helpful in ensuring the architecture is well grounded. 
 
-In fall 2014 I undertook leading the DevOps workstream for the IT4IT standard. In doing the IT4IT work, I am continually reminded of how IEEE and W3C do standards, with "rough consensus and running code." More abstract standards like IT4IT are challenging, because we get into so many subjective debates. It is my hope that an open simulation test bed might help ground such standards efforts. 
+In fall 2014 I undertook leading the DevOps workstream for the IT4IT standard. In doing the IT4IT work, I am continually reminded of how IETF and W3C do standards, with "rough consensus and running code." More abstract standards like IT4IT are challenging, because we get into so many subjective debates. It is my hope that an open simulation test bed might help ground such standards efforts. 
 
 Also, while it was easy to develop a high level "ivory tower" architecture for DevOps, I was not satisfied - it felt too superficial. I wanted to be sure that the abstractions I was developing were based in reality. This implementation proves out what will be published as the IT4IT DevOps / Agile scenario. 
 

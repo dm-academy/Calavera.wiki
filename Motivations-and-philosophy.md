@@ -12,6 +12,6 @@ In fall 2014 I undertook leading the DevOps workstream for the [IT4IT](http://ww
 
 Also, while it was easy to develop a high level "ivory tower" architecture for DevOps, I was not satisfied - it felt too superficial. I wanted to be sure that the abstractions I was developing were based in reality. This implementation proves out what will be published as the IT4IT DevOps / Agile scenario. 
 
-More generally, IT management has struggled for many years with fruitless, subjective debates around the best way to organize and manage the IT capability. While these simulations cannot overcome all such obstacles, they are intended to provide helpful insights that may eliminate some of the less profitable arguments. 
+More generally, IT management has struggled for many years with silo thinking and fruitless, subjective debates around the best way to organize and manage the IT capability. While systemic simulations cannot overcome all such obstacles, they are intended to provide helpful insights that may eliminate some of the less profitable arguments. 
 
 See also [A DevOps Simulation for Education](http://www.lean4it.com/2014/10/devops-simulation-for-education.html).

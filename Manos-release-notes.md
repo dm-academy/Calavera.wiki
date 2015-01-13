@@ -1,3 +1,7 @@
+Notice these release notes are superseded with the 1/13 release including BakeCalavera.sh script. 
+
+==================
+
 Manos is a Vagrant configuration and a simple associated Java servlet application. It's basically a "Hello World" appliance for Java development, including: 
 
 * JDK

@@ -14,7 +14,7 @@ Cara ("Face") - a simulated production environment (Java/Tomcat).
 
 Piernas ("Legs") - a subproject to integrate an engineering toolkit
 
-Projects are orthogonal to the pipeline. The first project is named "Hijo" (boy). Others may be named "Hija" (girl), "Gatito" (kitten), etc. At this point, the projects are more or less equivalent to products/services. 
+The pipeline supports multiple projects. The first project is named "Hijo" (boy). Others may be named "Hija" (girl), "Gatito" (kitten), etc. At this point, the projects are more or less equivalent to products/services. 
 
 Calavera is itself a key part of the larger InsanIT project, which will 
 

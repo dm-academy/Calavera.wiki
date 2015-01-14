@@ -11,7 +11,7 @@ Taking the "Calavera" name for the main project, using Spanish names for other p
 *  Piernas ("legs") for the infrastructure engineering
 *  Hijo ("boy") for the first project
 
-Note, I am assuming that projects are orthogonal to the pipeline. Other projects (Hija "girl," Gatito "kitten") can exist on the same infrastructure, simulating a shared services environment. This is where it will eventually get complicated... 
+Other projects (Hija "girl," Gatito "kitten") can exist on the same infrastructure, simulating a shared services environment. This is where it will eventually get complicated... 
 
 Thinking about Nervios ("nerves") for the monitoring & service management piece, but that's a ways out yet and I need to figure out the exact scope between Calavera and InsanIT. 
 

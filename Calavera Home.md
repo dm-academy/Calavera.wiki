@@ -18,7 +18,7 @@ The pipeline supports multiple projects. The first project is named "Hijo" (boy)
 
 Calavera is itself a key part of the larger InsanIT project, which will 
 
--- scale up the experiment to multiple (on the order of ~5k eventually) product pipelines and simulated representations thereof, using techniques from cellular automata, systems dynamics, and possibly video gaming
+-- scale up the experiment to multiple (on the order of ~5k products eventually) products, pipelines and simulated representations thereof, using techniques from cellular automata, systems dynamics, and possibly video gaming
 
 and 
 

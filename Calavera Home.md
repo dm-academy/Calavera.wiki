@@ -1,6 +1,6 @@
 Welcome to Calavera!
 
-Calavera is Spanish for "skull." The name was chosen to reflect a [walking skeleton](http://alistair.cockburn.us/Walking+skeleton), which is an important concept in Agile development. 
+Calavera is Spanish for "skull." The name was chosen to reflect a [walking skeleton](http://alistair.cockburn.us/Walking+skeleton), which is an important concept in Agile development. [More on the choice of imagery.](https://github.com/CharlesTBetz/Calavera/wiki/Why-the-names%3F)
 
 Calavera's goal is to provide an integrated, easy to install DevOps toolchain, using open source projects, for instructional and research purposes. It has several subprojects: 
 

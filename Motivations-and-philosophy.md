@@ -14,4 +14,8 @@ Also, while it was easy to develop a high level "ivory tower" architecture for D
 
 More generally, IT management has struggled for many years with silo thinking and fruitless, subjective debates around the best way to organize and manage the IT capability. While systemic simulations cannot overcome all such obstacles, they are intended to provide helpful insights that may eliminate some of the less profitable arguments. 
 
+In more depth, the following passage from a [recent CACM article](http://cacm.acm.org/magazines/2014/12/180787-computationally-modeling-human-emotion/fulltext) on computationally modeling human emotion reflects some of the motivations:
+
+_On an empirical level, computational models facilitate an expanded range of predictions compared to conventional theory. Computer simulations are a way to explore the temporal dynamics of emotion processes and form predictions about the source and time course of those dynamics. Manipulations of experimental conditions may be explored more extensively first with a computational model, as in ablating functionalities or testing responses under adverse conditions that may be costly, risky, or raise ethical concerns in vivo. Simulations can reveal unexpected model properties that suggest further exploration. Additionally, models of emotion ... have been incorporated into virtual humans, software artifacts that look and act like humans, capable of interacting with people in a virtual world they cohabit. These systems essentially allow for the study of emotion in a virtual ecology._
+
 See also [A DevOps Simulation for Education](http://www.lean4it.com/2014/10/devops-simulation-for-education.html).

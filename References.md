@@ -12,4 +12,5 @@ Some important links informing the architecture along the way:
 
 * http://www.slideshare.net/dstine4/jenkins-and-chef-infrastructure-ci-and-automated-deployment
 * http://www.slideshare.net/bamdadd/automated-deployment-pipeline-using-jenkins-puppet-mcollective-and-aws?related=1
+* http://docs.codehaus.org/display/MAVENUSER/Maven+Repository+Manager+Feature+Matrix
 

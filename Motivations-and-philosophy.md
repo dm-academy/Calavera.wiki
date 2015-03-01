@@ -4,9 +4,9 @@ First, IT education needs to keep pace with DevOps, Agile, and Cloud trends. Giv
 
 Second, teaching higher level concepts such as IT service management and enterprise architecture to students without industrial experience is very difficult. Presentations and books are too abstract; a simulation is critical. 
 
-This is the ultimate goal of the InsanIT project, to create a full simulation of a large scale enterprise with multiple DevOps pipelines interacting against shared services. Eventually this will include simulations of the higher order processes and functions such as service desk, ticketing, project and release management, and ultimately architecture and portfolio management.  
-
 Finally, architectural work (such as [IT4IT](http://opengroup.org/IT4IT)) too easily becomes abstract and "religious" when not grounded in a concrete reality. Calavera was inspired in part by the IT4IT efforts to define a DevOps toolchain; a reference implementation is helpful in ensuring the architecture is well grounded. 
+
+This is the ultimate goal of the InsanIT project, to create a full simulation of a large scale enterprise with multiple DevOps pipelines interacting against shared services. Eventually this will include simulations of the higher order processes and functions such as service desk, ticketing, project and release management, and ultimately architecture and portfolio management.  
 
 In fall 2014 I undertook leading the DevOps workstream for the [IT4IT](http://www.opengroup.org/IT4IT) standard. In doing the IT4IT work, I am continually reminded of how IETF and W3C do standards, with "rough consensus and running code." More abstract standards like IT4IT are challenging, because we get into so many subjective debates. It is my hope that an open simulation test bed might help ground such standards efforts. 
 

@@ -15,6 +15,8 @@ Other projects (Hija "girl," Gatito "kitten") can exist on the same infrastructu
 
 Thinking about Nervios ("nerves") for the monitoring & service management piece, but that's a ways out yet and I need to figure out the exact scope between Calavera and InsanIT. 
 
-To keep things on the light side, Calavera also translates as a rascal or reveller, which also works :-) 
+To keep things on the light side, Calavera also translates as a rascal or reveller, which also works :-)
+
+If you Google walking skeletons, you also get a lot of skeletons and roses. But I didn't want to name the machines Terrapin, Ripple, Jerry, Phil, etc...  
 
 -Charlie Betz

@@ -4,7 +4,7 @@ Calavera is Spanish for "skull." The name was chosen to reflect a [walking skele
 
 Calavera's goal is to provide an integrated, easy to install DevOps toolchain, using open source projects, for instructional and research purposes. It has several subprojects: 
 
-Manos ("Hands") - the first subproject, a Vagrant-based virtual appliance for test driven development using git, Java, Ant, JUnit, and Tomcat. A first alpha version is now available (see the ongoing release notes on the main page).
+Manos ("Hands") - the first subproject, a Vagrant-based virtual appliance for test driven development using git, Java, Ant, JUnit, and Tomcat. 
 
 Espina ("Spine") - a subproject to integrate a DevOps build and deploy toolchain including git, Jenkins, and a package repository, integrated with Manos. 
 

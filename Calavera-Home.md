@@ -26,7 +26,7 @@ and
 
 Here is a diagram (right-click and open in new tab if it's too small.):
 
-![](https://github.com/CharlesTBetz/Calavera/blob/master/docs/img/CalaveraArchitecture.jpg)
+![](https://github.com/dm-academy/Calavera/blob/master/docs/img/CalaveraArchitecture.png)
 
 * [Instructions](https://github.com/dm-academy/Calavera/blob/master/docs/Installation.md)
 * [Manos release notes](https://github.com/CharlesTBetz/Calavera/wiki/Manos-release-notes)
